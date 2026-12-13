@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local SQLite database (auto-created & seeded on startup)
+data/*.db
+data/*.sqlite
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
